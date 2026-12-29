@@ -7044,3 +7044,141 @@ img[src*="product-hero"], img[src*="what-is"], img[src*="how-it-works"], img[src
     width: 100% !important;
   }
 }
+
+/* === Per-site custom theme & responsive image sizing (Tactical Slate & Security Cobalt) === */
+:root {
+  --brand-primary: #2B4C7E;
+  --brand-primary-dark: #1A3154;
+  --brand-secondary: #3E69A8;
+  --brand-accent: #D9881E;
+  --brand-accent-hover: #B56E10;
+  --brand-accent-text: #FFFFFF;
+  --brand-soft: #EEF3F9;
+  --brand-border: #CAD8EA;
+  --brand-dark: #192330;
+}
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
+.navbar, .navbar.opened {
+  background-color: #192330 !important;
+  border-bottom: 2px solid #CAD8EA !important;
+}
+ .navbar .nav-link, .navbar .navbar-caption { color: #ffffff !important; } 
+.btn-warning, .btn-warning:active, .btn-warning:focus {
+  background-color: #D9881E !important;
+  border-color: #D9881E !important;
+  color: #FFFFFF !important;
+  min-height: 48px;
+  font-weight: 700 !important;
+}
+.btn-warning:hover {
+  background-color: #B56E10 !important;
+  border-color: #B56E10 !important;
+  color: #FFFFFF !important;
+}
+.btn-primary, .btn-primary:active, .btn-primary:focus {
+  background-color: #2B4C7E !important;
+  border-color: #2B4C7E !important;
+  color: #ffffff !important;
+  min-height: 48px;
+  font-weight: 700 !important;
+}
+.btn-primary:hover {
+  background-color: #1A3154 !important;
+  border-color: #1A3154 !important;
+  color: #ffffff !important;
+}
+footer, section[id*="footer"] {
+  background-color: #192330 !important;
+}
+/* Balanced responsive image sizing across all slots */
+section img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+.navbar-logo img, img[src*="logo.webp"] {
+  max-height: 46px !important;
+  width: auto !important;
+  max-width: 220px !important;
+  object-fit: contain !important;
+}
+img[src*="rating-stars"] {
+  max-width: 240px !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+img[src*="stock-warning"] {
+  max-width: 720px !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+img[src*="money-back"], img[src*="guarantee-seal"] {
+  max-width: 260px !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+img[src*="warning-icon"] {
+  max-width: 84px !important;
+  width: auto !important;
+  height: auto !important;
+}
+img[src*="checkout-preview"] {
+  width: 100% !important;
+  max-width: 880px !important;
+  height: auto !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12) !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+img[src*="reviewer-"], img[src*="customer-holding"], img[src*="customer-result"], img[src*="result-"] {
+  width: 100% !important;
+  max-width: 340px !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 10px !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+img[src*="offer-"], img[src*="package-"], img[src*="product-option-"] {
+  width: 100% !important;
+  max-width: 340px !important;
+  max-height: 440px !important;
+  object-fit: contain !important;
+  border-radius: 10px !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+img[src*="product-hero"], img[src*="what-is"], img[src*="how-it-works"], img[src*="how-to-use"], img[src*="before-after"], img[src*="features"], img[src*="section-image"], img[src*="bonus-"], img[src*="dosage-offer"], img[src*="product-feature"], img[src*="product-lifestyle"] {
+  max-height: 480px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  border-radius: 10px !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+@media (max-width: 767px) {
+  .display-1 { font-size: 2rem !important; line-height: 1.2 !important; }
+  .display-2 { font-size: 1.65rem !important; line-height: 1.25 !important; }
+  .display-5 { font-size: 1.25rem !important; line-height: 1.35 !important; }
+  .display-7 { font-size: 1rem !important; line-height: 1.55 !important; }
+  .btn { width: 100%; max-width: 100%; white-space: normal !important; padding: 0.75rem 1rem !important; }
+  .container, .container-fluid { padding-left: 16px !important; padding-right: 16px !important; }
+  img[src*="product-hero"] { max-height: 340px !important; }
+  img[src*="reviewer-"], img[src*="customer-holding"], img[src*="customer-result"] { max-width: 100% !important; }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .display-1 { font-size: 2.5rem !important; }
+  .display-2 { font-size: 2rem !important; }
+  .container { max-width: 96% !important; }
+}
